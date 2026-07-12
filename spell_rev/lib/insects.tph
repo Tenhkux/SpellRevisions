@@ -1,7 +1,6 @@
-//INSECTS //
+/// INSECTS
 
-
-ADD_SECTYPE ~k1insect~ @21002 // change this to "Insects Dispersed" or whatever
+ADD_SECTYPE ~k1insect~ @22001
  
 COPY_EXISTING ~msectype.2da~ ~override~
   COUNT_2DA_ROWS "2" "sectype_k1insect"
@@ -24,7 +23,7 @@ header = 1
 insert_point = 1
    END
  BUT_ONLY
-
+  
 LAF RES_NUM_OF_SPELL_NAME STR_VAR spell_name = ~CLERIC_GUST_OF_WIND_DRUID_VERSION~ RET spell_res END
 COPY_EXISTING ~%spell_res%.spl~ ~override~ 
 LPF ADD_SPELL_EFFECT  
@@ -38,9 +37,8 @@ LPF ADD_SPELL_EFFECT
         resource = k1#inse
 END
 BUT_ONLY
-/*
-COPY_EXISTING ~sppr318.spl~ ~override~
-LPF ADD_SPELL_EFFECT
+
+/*COPY_EXISTING ~sppr318.spl~ ~override~ LPF ADD_SPELL_EFFECT  
       INT_VAR
    opcode = 146
    target = 1 // self
@@ -48,21 +46,21 @@ LPF ADD_SPELL_EFFECT
    parameter2 = 1
    power = 0   
       STR_VAR
-   resource = k1#inse
+        resource = k1#inse
 END
-BUT_ONLY
-*/
-COPY_EXISTING ~sppr319a.spl~     ~override~
+BUT_ONLY*/
+
+COPY_EXISTING ~sppr319d.spl~     ~override~
 WRITE_BYTE 0x27 "%k1insect%" 
-COPY_EXISTING ~sppr319b.spl~     ~override~
+COPY_EXISTING ~sppr319e.spl~     ~override~
 WRITE_BYTE 0x27 "%k1insect%"
  
-COPY_EXISTING ~sppr517a.spl~     ~override~
+COPY_EXISTING ~sppr517d.spl~     ~override~
 WRITE_BYTE 0x27 "%k1insect%" 
-COPY_EXISTING ~sppr517b.spl~              ~override~
+COPY_EXISTING ~sppr517e.spl~     ~override~
 WRITE_BYTE 0x27 "%k1insect%"
  
-COPY_EXISTING ~sppr717a.spl~     ~override~
+COPY_EXISTING ~sppr717d.spl~     ~override~
 WRITE_BYTE 0x27 "%k1insect%" 
-COPY_EXISTING ~sppr717b.spl~     ~override~
+COPY_EXISTING ~sppr717e.spl~     ~override~
 WRITE_BYTE 0x27 "%k1insect%"

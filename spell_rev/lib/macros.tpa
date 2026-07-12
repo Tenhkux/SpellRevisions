@@ -1,6 +1,4 @@
-
-// everything here should probably be inlcuded into WeiDU
-
+// everything here should probably be included into WeiDU
 // nothing's left from Mike's old code... sorry, man, no offence intended
 
 ////////////////////////////////////////////////////////////////////////
@@ -344,3 +342,158 @@ END
 ////////////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////////////
 
+DEFINE_PATCH_MACRO ~update_item_descriptions~ BEGIN
+  ident=1
+  FOR (index = 0x54 ; index >= 0x50 ; index -= 4) BEGIN // Loop through descriptions
+    READ_LONG "%index%" "valid"
+    PATCH_IF ("%valid%" < 2147483646) AND ("%valid%" >= 0) BEGIN // Verify description is valid
+      READ_STRREF "%index%" "description"
+      INNER_PATCH_SAVE new_desc ~%description%~ BEGIN
+        LAUNCH_PATCH_MACRO ~%text_update%~
+      END
+      SAY_EVALUATED "%index%" ~%new_desc%~
+      // PATCH_PRINT ~%new_desc%~
+      ident -=1
+    END
+  END
+END
+
+DEFINE_PATCH_MACRO ~update_spell_descriptions~ BEGIN
+  ident=1
+  FOR (index = 0x54 ; index >= 0x50 ; index -= 4) BEGIN // Loop through descriptions
+    READ_LONG "%index%" "valid"
+    PATCH_IF ("%valid%" < 2147483646) AND ("%valid%" >= 0) BEGIN // Verify description is valid
+      READ_STRREF "%index%" "description"
+      INNER_PATCH_SAVE new_desc ~%description%~ BEGIN
+        LAUNCH_PATCH_MACRO ~%text_update%~
+      END
+      SAY_EVALUATED "%index%" ~%new_desc%~
+      // PATCH_PRINT ~%new_desc%~
+      ident -=1
+    END
+  END
+END
+
+DEFINE_PATCH_MACRO ~replace_spell_name~ BEGIN
+  REPLACE_TEXTUALLY CASE_SENSITIVE EXACT_MATCH ~%old_spell_name%~ ~%new_spell_name%~
+END
+
+DEFINE_ACTION_FUNCTION tooltips STR_VAR item=~ag#dummy~ BEGIN
+
+COPY_EXISTING tooltip.2da override
+
+  // Find the item entry
+  COUNT_2DA_COLS cn
+  READ_2DA_ENTRIES_NOW rn cn
+  row= 0 - 1
+  FOR (k=0;k<rn;k+=1) BEGIN
+    READ_2DA_ENTRY_FORMER rn k 0 itm
+    PATCH_IF ~%item%~ STRING_EQUAL_CASE ~%itm%~ BEGIN
+      FOR (i=1;i<cn;i+=1) BEGIN
+        READ_2DA_ENTRY_FORMER rn k i x
+        SET $ EVAL rn("%i%") = x
+      END
+      row=k
+      k=rn
+    END
+  END
+
+  // If it doesn't exist, add new one
+  PATCH_IF row<0 BEGIN
+    row=rn
+    SPRINT add ~~
+    FOR (i=1;i<cn;i+=1) BEGIN
+      SPRINT add ~%add%        -1~
+    END
+    INSERT_2DA_ROW rn cn ~%item%%add%~
+  END
+
+  // Preset entries, check if there are enough columns
+  d=0
+  PHP_EACH tip AS i => r BEGIN
+    SET $ EVAL rn("%i%") = r
+    i+=1
+    PATCH_IF cn<i BEGIN
+      d += i - cn
+      cn=i
+    END
+  END
+
+  // Insert strrefs, check if there are enough columns
+  hc=0
+  PATCH_IF FILE_EXISTS_IN_GAME ~%item%.itm~ BEGIN
+    INNER_PATCH_FILE ~%item%.itm~ BEGIN
+      READ_SHORT 0x68 hc
+    END
+  END
+  PHP_EACH insert AS i => r BEGIN
+    SET_2DA_ENTRY_LATER sl row i ~%r%~
+    PATCH_IF hc > cn - 1 BEGIN // No point in shifting columns if there are not that many headers
+      d+=1
+      cn+=1
+    END
+    i+=1
+    PATCH_IF cn<i BEGIN
+      d += i - cn
+      cn=i
+    END
+  END
+
+  // If there are not enough columns, extend the 2da
+  PATCH_IF d BEGIN
+    SPRINT add ~~
+    FOR (i=cn - d;i<cn;i+=1) BEGIN
+      SPRINT add ~%add%        -1~
+    END
+    cnt=0
+    REPLACE_EVALUATE ~\(.+\)~ BEGIN
+      SPRINT nl ~~
+      INNER_PATCH_SAVE ~MATCH1~ ~%MATCH1%~ BEGIN
+        REPLACE_EVALUATE ~\([%LNL%%MNL%%WNL%]\)~ BEGIN
+          SPRINT nl ~%MATCH1%~
+        END ~~
+      END
+      cnt+=1
+      PATCH_IF cnt>3 BEGIN
+        SPRINT ~MATCH1~ ~%MATCH1%        %add%~
+      END
+      PATCH_IF cnt=3 BEGIN
+        FOR (i=cn - d;i<cn;i+=1) BEGIN
+          SPRINT ~MATCH1~ ~%MATCH1%        %i%~
+        END
+      END
+    END ~%MATCH1%%nl%~
+  END
+
+  // Shift entries if something was inserted in the midst
+  PHP_EACH rn AS i => r BEGIN
+    PHP_EACH insert AS i2 => r2 BEGIN
+      PATCH_IF i2<=i BEGIN
+        i+=1
+      END
+    END
+    SET_2DA_ENTRY_LATER sl row i ~%r%~
+  END
+
+
+  SET_2DA_ENTRIES_NOW sl cn
+  PRETTY_PRINT_2DA
+END
+
+OUTER_SPRINT usab @100400 // ~Usable[ %tab%]+[Bb]y[ %tab%]*:~
+OUTER_SPRINT unus @100401 // ~\(Not[ %tab%]+\|Un\)[Uu]sable[ %tab%]+[Bb]y[ %tab%]*:~
+
+DEFINE_PATCH_FUNCTION ~update_item_descriptions_to_bgee~ BEGIN
+  PATCH_IF (ENGINE_IS ~bgee bg2ee eet~) BEGIN
+    FOR (index = 0x54 ; index >= 0x50 ; index -= 4) BEGIN // Loop through descriptions
+      READ_LONG index strref
+      PATCH_IF (strref < 2147483646 && strref >= 0) BEGIN // Verify description is valid
+        READ_STRREF index description
+        INNER_PATCH_SAVE new_desc ~%description%~ BEGIN
+          REPLACE_TEXTUALLY ~\(\([%LNL%%MNL%%WNL%][ %TAB%]*\(%usab%\|%unus%\)[ %TAB%]*\)\(\([%LNL%%MNL%%WNL%].*\)*\)?\)~  ~~
+        END
+        SAY_EVALUATED index ~%new_desc%~
+      END
+    END
+  END
+END

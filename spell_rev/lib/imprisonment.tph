@@ -1,79 +1,28 @@
-//Libraries.
-INCLUDE "%MOD_FOLDER%/lib/utilities/utilities.tpa"
+ADD_SECTYPE ~DV#Impris~ @22006
 
-
-//Imprisonment sectype for kill effect.
-ADD_SECTYPE "Imprisonment" @23000
-
-//Pretty print.
-COPY_EXISTING ~msectype.2da~ ~override~
-    PRETTY_PRINT_2DA
-BUT_ONLY
-
-
-//Set sectype in Imprisonment.
-WITH_SCOPE BEGIN
-    LAF get_spell_res STR_VAR spell = "WIZARD_IMPRISONMENT" RET res_name = resource END
-    
-    ACTION_IF NOT ("%res_name%" STRING_EQUAL_CASE "*") BEGIN
-        COPY_EXISTING ~%res_name%.spl~ ~override~
-            WRITE_BYTE 0x27 Imprisonment
-    END ELSE BEGIN
-        FAIL "imprisonment.tph: spell 'WIZARD_IMPRISONMENT' not found."
-    END
+ACTION_IF (FILE_EXISTS_IN_GAME ~spwi910d.spl~) THEN BEGIN // Arcane Imprisonment
+ COPY_EXISTING ~spwi910d.spl~ ~override~
+  WRITE_BYTE 0x27 "%DV#Impris%"
 END
 
-//Patch freedom spell.
-WITH_SCOPE BEGIN
-    LAF get_spell_res STR_VAR spell = "WIZARD_FREEDOM" RET res_name = resource END
-
-    ACTION_IF NOT ("%res_name%" STRING_EQUAL_CASE "*") BEGIN
-        COPY_EXISTING ~%res_name%.spl~ ~override~
-            LPF CLONE_EFFECT INT_VAR
-                check_globals = 0
-                match_opcode = 212          //Freedom.
-                opcode = 221                //Sectype removal.
-                parameter1 = 9              //Power.
-                parameter2 = Imprisonment
-            STR_VAR
-                insert = "below"
-            END
-    END ELSE BEGIN
-        FAIL "imprisonment.tph: spell 'WIZARD_FREEDOM' not found."
-    END
+ACTION_IF (FILE_EXISTS_IN_GAME ~spin788.spl~) THEN BEGIN // Demilich Soul Trap
+ COPY_EXISTING ~spin788.spl~ ~override~
+  WRITE_BYTE 0x27 "%DV#Impris%"
 END
 
-//Patch rages.
-WITH_SCOPE BEGIN
-    LAF get_spell_res STR_VAR spell = "WIZARD_IMPRISONMENT" RET res_name_imp = resource END
-    ACTION_IF ("%res_name_imp%" STRING_EQUAL_CASE "*") BEGIN
-        FAIL "imprisonment.tph: spell 'WIZARD_IMPRISONMENT' not found."
+ACTION_IF (FILE_EXISTS_IN_GAME ~spwi917d.spl~) THEN BEGIN // Arcane Freedom
+ COPY_EXISTING ~spwi917d.spl~ ~override~
+  LPF DELETE_SPELL_EFFECT INT_VAR opcode_to_delete = 221 END
+  LPF ADD_SPELL_EFFECT
+    INT_VAR
+    opcode          = 221
+    target          = 3
+    power           = 9
+    savingthrow     = 0
+    parameter1      = 9
+    parameter2      = EVALUATE_BUFFER %DV#Impris%
+    timing          = 1
+    insert_point    = 1
     END
-
-    ACTION_FOR_EACH spell IN
-        "BARBARIAN_RAGE"
-        "BERSERKER_RAGE"
-        "MINSC_BERSERK"
-    BEGIN
-        LAF get_spell_res STR_VAR spell = EVAL "%spell%" RET res_name = resource END
-        ACTION_IF NOT ("%res_name%" STRING_EQUAL_CASE "*") BEGIN
-            COPY_EXISTING ~%res_name%.spl~ ~override~
-                LPF CLONE_EFFECT INT_VAR
-                    check_globals = 0
-                    match_opcode = 101      //Immunity to effect.
-                    match_parameter2 = 213  //Maze.
-                    opcode = 206            //Protection from spell.
-                    parameter1 = 0          //Zero out.
-                    parameter2 = 0
-                STR_VAR
-                    resource = EVAL "%res_name_imp%"
-                    insert = "below"
-                END
-        END ELSE BEGIN
-            //Fail except on Minsc's berserk for all except iwd.
-            ACTION_IF (NOT (GAME_INCLUDES "iwd")) AND ("%spell%" STRING_EQUAL_CASE "MINSC_BERSERK") BEGIN
-                FAIL "imprisonment.tph: spell '%spell%' not found."
-            END
-        END
-    END
+  BUT_ONLY
 END

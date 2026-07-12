@@ -1,5 +1,5 @@
 //////////////////////////////////////////////
-//  functions
+// Functions
 
 DEFINE_PATCH_FUNCTION bypass_mirror_image INT_VAR
   skip_check = 0 // check for projectile by default
@@ -11,13 +11,13 @@ BEGIN
   END
 
   GET_OFFSET_ARRAY headers 0x64 4 0x68 2 0 0 length
-  PHP_EACH headers AS i => r BEGIN // list abilities
-    READ_SHORT r+0x26 pronum // read projectile
-    PATCH_IF skip_check || (VARIABLE_IS_SET $mirror_ignore(~%pronum%~)) BEGIN // if projectile is valid
+  PHP_EACH headers AS i => r BEGIN // List abilities
+    READ_SHORT r+0x26 pronum // Read projectile
+    PATCH_IF skip_check || (VARIABLE_IS_SET $mirror_ignore(~%pronum%~)) BEGIN // Check if projectile is valid
       GET_OFFSET_ARRAY2 effects r ITM_V10_HEAD_EFFECTS
-      PHP_EACH effects AS i2 => r2 BEGIN // list ability effects
-        PATCH_IF (SHORT_AT r2) = 12 BEGIN // if the opcode is "damage"
-          WRITE_BYTE r2+0x27 THIS | 1 // set "ignore MI" flag
+      PHP_EACH effects AS i2 => r2 BEGIN // List ability effects
+        PATCH_IF (SHORT_AT r2) = 12 BEGIN // Check if the opcode is damage
+          WRITE_BYTE r2+0x27 THIS | 1 // Set "ignore MI" flag
         END
       END
     END
@@ -25,10 +25,10 @@ BEGIN
 END
 
 //////////////////////////////////////////////
-//  patching
+// Patching
 
-// list AoE projectiles
-ACTION_FOR_EACH ~pronumber~ IN // vanilla projectiles
+// List AoE projectiles
+ACTION_FOR_EACH ~pronumber~ IN // Vanilla projectiles
   ~3~ // ARROWEX
   ~18~ // BULLETEX
   ~38~ // FIREBALL
@@ -58,12 +58,12 @@ ACTION_FOR_EACH ~pronumber~ IN // vanilla projectiles
   ~250~ // CONECOLD
   ~251~ // PHOLYST
   ~252~ // PUNHLST
-  ~253~ // PSPRAY   (prismatic spray)... assuming BIGNAREA was a typo, 254 hasn't been added
+  ~253~ // PSPRAY
   ~256~ // REDHIT
-  // ~258~ // PFIRE3 (melf's minute meteors/sol's searing orb??)
+  //~258~ // PFIRE3 (melf's minute meteors/sol's searing orb??)
   ~261~ // HOLYAREA
   ~262~ // UNLYAREA
-  ~265~ // STRMVENG (storm of vengeance)
+  ~265~ // STRMVENG
   ~266~ // Comet
   ~270~ // SPDRBRTH
   ~272~ // DRAGGREE
@@ -74,13 +74,41 @@ END
 
 ACTION_FOR_EACH ~pro~ IN // mod-added projectiles
   ~burnhand~ // Fixpack's OBC Burning Hands
+  //~dvobmist~ // SR's Obscuring Mist
+  //~dvsilenc~ // SR's Silence
+  ~dvspgrow~ // SR's Spike Growth
   ~dvflame~  // SR's Flame Strike
+  //~dvgcommd~ // SR's Greater Command
+  //~dvrepuls~ // SR's Repulsion
+  ~dvbladeb~ // SR's Blade Barrier
+  //~dvfdawn~  // SR's False Dawn
+  //~dvnatbty~ // SR's Nature's Beauty
+  //~dvschaos~ // SR's Chaos
+  ~dvstormv~ // SR's Storm of Vengeance
   ~dvburnhd~ // SR's Burning Hands
+  //~dvfogc~   // SR's Obscuring Mist
+  //~dvstink~  // SR's Stinking Cloud
+  ~dvsndbr~  // SR's Sound Burst
+  //~dvgldust~ // SR's Glitterdust
+  //~dvsplthr~ // SR's Spell Thrust
+  ~dvvtrsph~ // SR's Vitriolic Sphere
   ~dvckill~  // SR's Cloudkill
+  //~dvsdoor~  // SR's Shadow Door
   ~dvsunfir~ // SR's Sunfire
   ~dvafog~   // SR's Acid Fog
   ~dvicloud~ // SR's Incendiary Cloud
   ~dvmswarm~ // SR's Meteor Swarm
+  ~arowex2~  // IR's Explosion
+  //~belt10~   // IR's Inertial Barrier
+  //~clck07~   // IR's Blinding Beauty
+  ~halb09~   // IR's Smashing Wave
+  //~helm30~   // IR's Shadow Door
+  //~misc31~   // IR's Silence
+  //~misc3m~   // IR's Confusion
+  //~plat12~   // IR's Aura of Despair
+  //~staf09~   // IR's Aura of Command
+  //~sw1h36~   // IR's Silence
+  ~wand11~   // IR's Flame Strike
 BEGIN
   OUTER_SET pronumber = IDS_OF_SYMBOL (projectl ~%pro%~) + 1
   ACTION_IF (pronumber > 0) BEGIN
@@ -88,7 +116,7 @@ BEGIN
   END
 END
 
-// patch all item abilities and spells using AoE projectiles
+// Patch all item abilities and spells using AoE projectiles
 COPY_EXISTING_REGEXP GLOB ~^.+\.itm$~ ~override~
                           ~^.+\.spl$~ ~override~
   PATCH_IF (SOURCE_SIZE > 0x71) BEGIN
@@ -96,14 +124,13 @@ COPY_EXISTING_REGEXP GLOB ~^.+\.itm$~ ~override~
   END
 BUT_ONLY
 
-// now patch special cases where the spell/item ability isn't using an AoE-specific projectile that exist...
-// ...in both SR and vanilla
+// Now patch special cases where the spell/item ability isn't using an AoE-specific projectile that exists, SR and vanilla
 ACTION_FOR_EACH spell IN
-              ~abzaway~  ~override~ // custom abazigal spell
-              ~spcl237d~  ~override~ // greater sun
-              ~sppr707~  ~override~ // sunray's base damage
-              ~sppr720~  ~override~ // earthquake
-              ~sppr730d~ ~override~ // aura of flaming death
+              ~abzaway~  ~override~ // Custom Abazigal spell
+              ~spcl237d~  ~override~ // Greater Sun
+              ~sppr707~  ~override~ // Sunray's base damage
+              ~sppr720~  ~override~ // Earthquake
+              ~sppr730d~ ~override~ // Aura of Flaming Death
 BEGIN
   ACTION_IF FILE_EXISTS_IN_GAME ~%spell%.spl~ BEGIN
     COPY_EXISTING ~%spell%.spl~ ~override~ PATCH_IF (SOURCE_SIZE > 0x71) BEGIN
@@ -112,11 +139,11 @@ BEGIN
   END
 END
 
-ACTION_IF (MOD_IS_INSTALLED ~setup-spell_rev.tp2~ 0) BEGIN // ...only in SR
+ACTION_IF (MOD_IS_INSTALLED ~setup-spell_rev.tp2~ 0) BEGIN // Only in SR
   ACTION_FOR_EACH spell IN
-    ~sppr313d~ // holy smite (can't bypass MI in vanilla)
-    ~sppr314d~ // unholy blight (can't bypass MI in vanilla)
-    ~spwi403a~ // fire shield blue
+    ~sppr313d~ // Holy Smite (can't bypass MI in vanilla)
+    ~sppr314d~ // Unholy Blight (can't bypass MI in vanilla)
+    ~spwi403a~ // Fire Shield Blue
     ~spwi403b~
     ~spwi403c~
     ~spwi403d~
@@ -124,7 +151,7 @@ ACTION_IF (MOD_IS_INSTALLED ~setup-spell_rev.tp2~ 0) BEGIN // ...only in SR
     ~spwi403f~
     ~spwi403g~
     ~spwi403h~
-    ~spwi418a~ // fire shield red
+    ~spwi418a~ // Fire Shield Red
     ~spwi418b~
     ~spwi418c~
     ~spwi418d~
@@ -132,13 +159,13 @@ ACTION_IF (MOD_IS_INSTALLED ~setup-spell_rev.tp2~ 0) BEGIN // ...only in SR
     ~spwi418f~
     ~spwi418g~
     ~spwi418h~
-    ~spwi616~  // disintegrate
-    ~sppr319b~ // summon insects (can't bypass MI in vanilla)
-    ~sppr517b~ // insect plague (can't bypass MI in vanilla)
-    ~sppr606d~ // fire seeds (with this as a spell, Protection from Fire can protect against the animation)
-    ~sppr609f~ // false dawn (can't bypass MI in vanilla)
-    ~sppr707f~ // sunray's undead damage (can't bypass MI in vanilla)
-    ~sppr717b~ // creeping doom (can't bypass MI in vanilla)
+    ~spwi616~  // Disintegrate
+    ~sppr319b~ // Summon Insects (can't bypass MI in vanilla)
+    ~sppr517b~ // Insect Plague (can't bypass MI in vanilla)
+    ~sppr606d~ // Fire Seeds (with this as a spell, Protection from Fire can protect against the animation)
+    ~sppr609f~ // False Dawn (can't bypass MI in vanilla)
+    ~sppr707f~ // Sunray's undead damage (can't bypass MI in vanilla)
+    ~sppr717b~ // Creeping Doom (can't bypass MI in vanilla)
   BEGIN
     ACTION_IF FILE_EXISTS_IN_GAME ~%spell%.spl~ BEGIN
       COPY_EXISTING ~%spell%.spl~ ~override~ PATCH_IF (SOURCE_SIZE > 0x71) BEGIN
@@ -146,13 +173,19 @@ ACTION_IF (MOD_IS_INSTALLED ~setup-spell_rev.tp2~ 0) BEGIN // ...only in SR
       END BUT_ONLY
     END
   END
-END ELSE BEGIN // ...and only in vanilla  
-  COPY_EXISTING ~fireseed.itm~ ~override~ // fire seeds
-                ~sppr951d.itm~ ~override~ // fire shield blue
-                ~sppr952d.itm~ ~override~ // fire shield red
-    PATCH_IF (SOURCE_SIZE > 0x71) BEGIN
-      LPF bypass_mirror_image INT_VAR skip_check=1 END
+END ELSE BEGIN // Only in vanilla  
+  ACTION_FOR_EACH resource IN
+    ~fireseed.itm~ ~override~ // Fire Seeds
+    ~sppr951d.itm~ ~override~ // Fire Shield Blue
+    ~sppr952d.itm~ ~override~ // Fire Shield Red
+  BEGIN
+    ACTION_IF (FILE_EXISTS_IN_GAME ~%resource%.spl~) BEGIN
+      COPY_EXISTING 
+      PATCH_IF (SOURCE_SIZE > 0x71) BEGIN
+        LPF bypass_mirror_image INT_VAR skip_check=1 END
+      END
     END
-  IF_EXISTS BUT_ONLY
+  END
 END
 
+COPY ~spell_rev\shared\dvmirror.mrk~        ~override~  // Used to detect if SR's Mirror Image Fix is installed
