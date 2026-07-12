@@ -543,7 +543,7 @@ Casting Time: 2
 Area of Effect: 1 creature
 Saving Throw: None
 
-By means of this spell, the wizard creates a magical arrow that speeds to its target unerringly. The arrow deals 1d6 + 2 missile damage and 2d4 acid damage, and will deal an additional 2d4 acid damage at the end of each round for the duration of the spell, up to a maximum of 5 rounds at 15th level.~
+By means of this spell, the wizard creates a magical arrow that speeds to its target unerringly. The arrow deals 1d6 + 2 missile damage and 2d4 acid damage, and will deal an additional 2d4 acid damage at the end of each round for the duration of the spell, up to a maximum of 7 rounds at 21st level.~
 
 @471=~Mirror Image~
 @472=~Mirror Image
@@ -761,8 +761,8 @@ Hobgoblin Shaman (4 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Known Spells:
- 1° Armor of Faith, Bless, Cure Light Wounds (x2), Resist Fear
- 2° Chant, Hold Person, Silence~
+ 1ï¿½ Armor of Faith, Bless, Cure Light Wounds (x2), Resist Fear
+ 2ï¿½ Chant, Hold Person, Silence~
 
 /*------------------Level 3------------------*/
 
@@ -928,9 +928,9 @@ Gray Ooze (3 HD):
  FR 100%, CR 100%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 100%
-– Protected Against: Backstabs, Disease, Level Drain, Petrification, Poison, and Stun
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Magic Resistance: 100%
+ï¿½ Protected Against: Backstabs, Disease, Level Drain, Petrification, Poison, and Stun
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
 
 Ochre Jelly (5 HD):
  ST14, DE10, CO-, IN3, WI3, CH3
@@ -941,9 +941,9 @@ Ochre Jelly (5 HD):
  FR 0%, CR 50%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 10%
-– Protected Against: Backstabs, Disease, Level Drain, Petrification, Poison, and Stun
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
+ï¿½ Magic Resistance: 10%
+ï¿½ Protected Against: Backstabs, Disease, Level Drain, Petrification, Poison, and Stun
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
 
 @519=~Non-Detection~
 @520=~Non-Detection
@@ -1435,7 +1435,7 @@ Salamander (7 HD):
  FR 100%, CR -50%, ER 50%, AR 0%
 
 Special Characteristics:
-– Fiery: target suffers 1d6 fire damage
+ï¿½ Fiery: target suffers 1d6 fire damage
 
 Ogre Mage (7 HD):
  STR 18/100, DEX 10, CON 16
@@ -1445,8 +1445,8 @@ Ogre Mage (7 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Regeneration: 1 hp/round
-– Spellcasting: spells can be cast in this form
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Spellcasting: spells can be cast in this form
 
 Mustard Jelly (7 HD):
  STR 14, DEX 10, CON 10
@@ -1456,11 +1456,11 @@ Mustard Jelly (7 HD):
  FR 0%, CR 50%, ER 100%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 100%
-– Protected Against: Backstabs, Disease, Level Drain, Normal Weapons, Petrification, Poison, and Stun
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Slowing: target is slowed for 1 turn (save vs. breath at -2 neg.)
-– Venomous: target suffers 2 poison damage every round for 5 rounds (save vs. poison neg.)
+ï¿½ Magic Resistance: 100%
+ï¿½ Protected Against: Backstabs, Disease, Level Drain, Normal Weapons, Petrification, Poison, and Stun
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Slowing: target is slowed for 1 turn (save vs. breath at -2 neg.)
+ï¿½ Venomous: target suffers 2 poison damage every round for 5 rounds (save vs. poison neg.)
 
 Sword Spider (5 HD):
  STR 17, DEX 16, CON 15
@@ -1470,8 +1470,8 @@ Sword Spider (5 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Poison and Web
-– Venomous: target suffers 1 poison damage every second for 2 rounds (save vs. poison neg.)
+ï¿½ Protected Against: Poison and Web
+ï¿½ Venomous: target suffers 1 poison damage every second for 2 rounds (save vs. poison neg.)
 
 Winter Wolf (6 HD):
  STR 15, DEX 17, CON 15
@@ -1481,7 +1481,7 @@ Winter Wolf (6 HD):
  FR -25%, CR 100%, ER 0%, AR 0%
 
 Special Characteristics:
-– Frostbite: target is blasted with icy breath, suffering 6d4 cold damage (save vs. breath half)
+ï¿½ Frostbite: target is blasted with icy breath, suffering 6d4 cold damage (save vs. breath half)
 
 Troll (7 HD):
  STR 18/00, DEX 16, CON 20
@@ -1491,8 +1491,8 @@ Troll (7 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Regeneration: 1 hp/second
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
+ï¿½ Regeneration: 1 hp/second
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
 
 @593=~Enchanted Weapon~
 @594=~Enchanted Weapon
@@ -1599,8 +1599,8 @@ Giant Spider (4 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Web
-– Venomous: target suffers 1 poison damage every second for 5 rounds (save vs. poison neg.)
+ï¿½ Protected Against: Web
+ï¿½ Venomous: target suffers 1 poison damage every second for 5 rounds (save vs. poison neg.)
 
 Sword Spider (5 HD):
  ST17, DE14, CO15, IN6, WI11, CH3
@@ -1611,7 +1611,7 @@ Sword Spider (5 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Poison and Web~
+ï¿½ Protected Against: Poison and Web~
 
 @605=~Farsight~
 @606=~Farsight
@@ -1694,9 +1694,9 @@ Shadow (5 HD):
  FR 0%, CR 100%, ER 0%, AR 100%
 
 Special Characteristics:
-– Protected Against: Backstabs, Death, Normal Weapons, Petrification, and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Chill Touch: target suffers a -2 penalty to Strength for 1 turn
+ï¿½ Protected Against: Backstabs, Death, Normal Weapons, Petrification, and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Chill Touch: target suffers a -2 penalty to Strength for 1 turn
 
 Wraith (7 HD):
  ST14, DE12, CO-, IN10, WI12, CH10
@@ -1707,9 +1707,9 @@ Wraith (7 HD):
  FR 0%, CR 100%, ER 0%, AR 100%
 
 Special Characteristics:
-– Protected Against: Backstabs, Death, Normal Weapons, Petrification, and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Life Drain: target is drained 1 level, restoring 5 hit points to the wraith (save vs. death at -4 neg.)~
+ï¿½ Protected Against: Backstabs, Death, Normal Weapons, Petrification, and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Life Drain: target is drained 1 level, restoring 5 hit points to the wraith (save vs. death at -4 neg.)~
 
 @613=~Cloudkill~
 @614=~Cloudkill
@@ -1763,7 +1763,7 @@ Ogre Berserker (5 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Enrage (1x per day)
+ï¿½ Enrage (1x per day)
 
 Ogre Mage (7 HD):
  ST18, DE10, CO16, IN15, WI11, CH13
@@ -1774,13 +1774,13 @@ Ogre Mage (7 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Regeneration: 1 hp/round
-– Invisibility (at will)
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Invisibility (at will)
 
 Known Spells:
- 1° Obscuring Mist, Magic Missile (x2), Shield
- 2° Horror, Mirror Image
- 3° Slow, Dire Charm~
+ 1ï¿½ Obscuring Mist, Magic Missile (x2), Shield
+ 2ï¿½ Horror, Mirror Image
+ 3ï¿½ Slow, Dire Charm~
 
 @619=~Shadow Door~
 @620=~Shadow Door
@@ -1985,7 +1985,7 @@ Lesser Fire Elemental (8 HD):
  FR 100%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
 
 @643=~Protection from Acid~
 @644=~Protection from Acid
@@ -2050,7 +2050,7 @@ Lesser Air Elemental (8 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
 
 @651=~Conjure Lesser Earth Elemental~
 @652=~Conjure Lesser Earth Elemental
@@ -2074,7 +2074,7 @@ Lesser Earth Elemental (8 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
 
 @653=~Spell Deflection~
 @654=~Spell Deflection
@@ -2141,9 +2141,9 @@ Invisible Stalker (8 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Natural Invisibility: permanent improved invisibility
-– Sneak Attack: 2x backstab multiplier~
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Natural Invisibility: permanent improved invisibility
+ï¿½ Sneak Attack: 2x backstab multiplier~
 
 @663=~Globe of Invulnerability~
 @664=~Globe of Invulnerability
@@ -2412,9 +2412,9 @@ Wyvern (7 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Entangle, Grease, Hold, Poison, Sleep, Slow, Stun, and Web
-– Wyvern Bite: target suffers 2 poison damage every second for 2 rounds (save vs. poison at -2 neg.)
-– Wyvern Stinger: target suffers 3 poison damage every second for 5 rounds (save vs. poison at -4 neg.)
+ï¿½ Protected Against: Entangle, Grease, Hold, Poison, Sleep, Slow, Stun, and Web
+ï¿½ Wyvern Bite: target suffers 2 poison damage every second for 2 rounds (save vs. poison at -2 neg.)
+ï¿½ Wyvern Stinger: target suffers 3 poison damage every second for 5 rounds (save vs. poison at -4 neg.)
 
 Greater Wyvern (9 HD):
  ST18, DE16, CO16, IN6, WI12, CH9
@@ -2426,9 +2426,9 @@ Greater Wyvern (9 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Entangle, Grease, Hold, Poison, Sleep, Slow, Stun, and Web
-– Wyvern Bite: target suffers 2 poison damage every second for 2 rounds (save vs. poison at -2 neg.)
-– Wyvern Stinger: target suffers 3 poison damage every second for 5 rounds (save vs. poison at -4 neg.)~
+ï¿½ Protected Against: Entangle, Grease, Hold, Poison, Sleep, Slow, Stun, and Web
+ï¿½ Wyvern Bite: target suffers 2 poison damage every second for 2 rounds (save vs. poison at -2 neg.)
+ï¿½ Wyvern Stinger: target suffers 3 poison damage every second for 5 rounds (save vs. poison at -4 neg.)~
 
 @697=~Conjure Fire Elemental~
 @698=~Conjure Fire Elemental
@@ -2455,7 +2455,7 @@ Fire Elemental (12 HD):
  FR 100%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun
 
 Greater Fire Elemental (16 HD):
  ST18, DE19, CO18, IN6, WI11, CH11
@@ -2466,7 +2466,7 @@ Greater Fire Elemental (16 HD):
  FR 100%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
 
 @699=~Conjure Air Elemental~
 @700=~Conjure Air Elemental
@@ -2493,7 +2493,7 @@ Air Elemental (12 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun
 
 Greater Air Elemental (16 HD):
  ST18, DE21, CO18, IN6, WI11, CH11
@@ -2504,7 +2504,7 @@ Greater Air Elemental (16 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
 
 @701=~Conjure Earth Elemental~
 @702=~Conjure Earth Elemental
@@ -2531,7 +2531,7 @@ Earth Elemental (12 HD):
  FR 100%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun
 
 Greater Earth Elemental (16 HD):
  ST23, DE8, CO21, IN6, WI11, CH11
@@ -2542,7 +2542,7 @@ Greater Earth Elemental (16 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
+ï¿½ Protected Against: Fear, Hold, Poison, Polymorph, Normal Weapons, Sleep, and Stun~
 
 @703=~Animate Warrior~
 @704=~Animate Warrior
@@ -2566,9 +2566,9 @@ Skeleton Warrior (9 HD):
  FR 0%, CR 100%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 90%
-– Protected Against: Backstabs, Death, Petrification, and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
+ï¿½ Magic Resistance: 90%
+ï¿½ Protected Against: Backstabs, Death, Petrification, and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
 
 @705=~Summon Nishruu~
 @706=~Summon Nishruu
@@ -2592,9 +2592,9 @@ Nishruu (9 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Absorb Magic: every spell cast against the nishruu is absorbed and instead heals the creature by 1d8 + 1 hit points
-– Drain Magic: arcane casters struck lose one memorized spell chosen at random from the highest level possible
-– Feeblemindness: target is feebleminded for 1 turn (save vs. spell at -2 neg.)~
+ï¿½ Absorb Magic: every spell cast against the nishruu is absorbed and instead heals the creature by 1d8 + 1 hit points
+ï¿½ Drain Magic: arcane casters struck lose one memorized spell chosen at random from the highest level possible
+ï¿½ Feeblemindness: target is feebleminded for 1 turn (save vs. spell at -2 neg.)~
 
 @707=~Stone to Flesh~
 @708=~Stone to Flesh
@@ -2705,15 +2705,15 @@ Death Knight (13 HD):
  FR 0%, CR 100%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 75%
-– Protected Againt: Backstabs, Death, Normal Weapons, and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Aura of Fear: opponents in a 5' radius flee in terror (save vs. spell neg.)
-– Detect Invisibility (permanent)
-– Unholy Fireball (1x per day)
+ï¿½ Magic Resistance: 75%
+ï¿½ Protected Againt: Backstabs, Death, Normal Weapons, and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Aura of Fear: opponents in a 5' radius flee in terror (save vs. spell neg.)
+ï¿½ Detect Invisibility (permanent)
+ï¿½ Unholy Fireball (1x per day)
 
 Known Spells:
-– Dispel Magic (1x per 5 rounds), Power Word: Stun, Symbol of Death, Symbol of Pain, Power Word: Blind, Power Word: Kill~
+ï¿½ Dispel Magic (1x per 5 rounds), Power Word: Stun, Symbol of Death, Symbol of Pain, Power Word: Blind, Power Word: Kill~
 
 @733=~Prismatic Mantle~
 @734=~Prismatic Mantle
@@ -2843,8 +2843,8 @@ Magical Sword (10 HD):
  FR 100%, CR 100%, ER 100%, AR 100%
 
 Special Characteristics:
-– Protected Against: Backstabs, Death, Petrification, and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
+ï¿½ Protected Against: Backstabs, Death, Petrification, and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects~
 
 @749=~Summon Efreeti~
 @750=~Summon Efreeti
@@ -2868,14 +2868,14 @@ Efreeti (10 HD):
  FR 100%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Fiery: target suffers 1d4 fire damage
+ï¿½ Fiery: target suffers 1d4 fire damage
 
 Known Spells:
- 1° Burning Hands, Magic Missile (x2), Shield
- 2° Agannazar's Scorcher, Invisibility (x2)
- 3° Fireball (x3)
- 4° Fire Shield (x2)
- 5° Conjure Lesser Fire Elemental~
+ 1ï¿½ Burning Hands, Magic Missile (x2), Shield
+ 2ï¿½ Agannazar's Scorcher, Invisibility (x2)
+ 3ï¿½ Fireball (x3)
+ 4ï¿½ Fire Shield (x2)
+ 5ï¿½ Conjure Lesser Fire Elemental~
 
 @751=~Summon Djinni~
 @752=~Summon Djinni
@@ -2899,11 +2899,11 @@ Djinni (10 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Known Spells:
- 1° Magic Missile (x3), Shield
- 2° Invisibility (x2), Mirror Image
- 3° Haste, Lightning Bolt (x2)
- 4° Improved Invisibility, Minor Globe of Invulnerability
- 5° Conjure Lesser Air Elemental~
+ 1ï¿½ Magic Missile (x3), Shield
+ 2ï¿½ Invisibility (x2), Mirror Image
+ 3ï¿½ Haste, Lightning Bolt (x2)
+ 4ï¿½ Improved Invisibility, Minor Globe of Invulnerability
+ 5ï¿½ Conjure Lesser Air Elemental~
 
 @753=~Summon Hakeashar~
 @754=~Summon Hakeashar
@@ -2927,10 +2927,10 @@ Hakeashar (12 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Normal Weapons
-– Absorb Magic: every spell cast against the hakeshar is absorbed and instead heals the creature by 1d8 + 1 hit points
-– Drain Magic: arcane casters struck lose one memorized spell chosen at random from the highest level possible
-– Mindbreaking: target is feebleminded permanently (save vs. spell at -2 neg.)~
+ï¿½ Protected Against: Normal Weapons
+ï¿½ Absorb Magic: every spell cast against the hakeshar is absorbed and instead heals the creature by 1d8 + 1 hit points
+ï¿½ Drain Magic: arcane casters struck lose one memorized spell chosen at random from the highest level possible
+ï¿½ Mindbreaking: target is feebleminded permanently (save vs. spell at -2 neg.)~
 
 @755=~Control Undead~
 @756=~Control Undead
@@ -3009,8 +3009,8 @@ Otyugh (7 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Disease
-– Diseasing: target suffers 1 damage per round and slowness for 1 turn (save vs. poison at -2 neg.)
+ï¿½ Protected Against: Disease
+ï¿½ Diseasing: target suffers 1 damage per round and slowness for 1 turn (save vs. poison at -2 neg.)
 
 Neo-Otyugh (12 HD):
  ST18, DE12, CO16, IN12, WI12, CH5
@@ -3021,8 +3021,8 @@ Neo-Otyugh (12 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Disease
-– Diseasing: target suffers 2 damage per round and slowness for 1 turn (save vs. poison at -2 neg.)~
+ï¿½ Protected Against: Disease
+ï¿½ Diseasing: target suffers 2 damage per round and slowness for 1 turn (save vs. poison at -2 neg.)~
 
 
 /*------------------Level 8------------------*/
@@ -3120,13 +3120,13 @@ Glabrezu (15 HD):
  FR 50%, CR 50%, ER 100%, AR 50%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Protected Against: Normal/+1 Weapons and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Detect Invisibility (permanent)
+ï¿½ Magic Resistance: 50%
+ï¿½ Protected Against: Normal/+1 Weapons and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Detect Invisibility (permanent)
  
 Known Spells:
-– Mirror Image (1x per 5 rounds), Dispel Magic (1x per 5 rounds), Unholy Blight (1x per 5 rounds), Confusion (1x per 5 rounds), Power Word: Stun (1x per 5 rounds)~
+ï¿½ Mirror Image (1x per 5 rounds), Dispel Magic (1x per 5 rounds), Unholy Blight (1x per 5 rounds), Confusion (1x per 5 rounds), Power Word: Stun (1x per 5 rounds)~
 
 @779=~Moment of Prescience~
 @780=~Moment of Prescience
@@ -3307,8 +3307,8 @@ Umber Hulk (8 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Protected Against: Confusion
-– Confusing Gaze (at will): target is confused for 5 rounds (save vs. spell neg.)~
+ï¿½ Protected Against: Confusion
+ï¿½ Confusing Gaze (at will): target is confused for 5 rounds (save vs. spell neg.)~
 
 
 /*------------------Level 9------------------*/
@@ -3365,16 +3365,16 @@ Pit Fiend (20 HD):
  FR 100%, CR 50%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 65%
-– Regeneration: 2 hp/round
-– Protected Against: Normal/+1/+2 Weapons and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Detect Invisibility (permanent)
-– Constricting: 25% chance target is stunned for 1 round (save vs. death at -4 penalty neg.)
-– Venomous: 25% chance target suffers 5 poison every second for 2 rounds (save vs. poison at -4 neg.)
+ï¿½ Magic Resistance: 65%
+ï¿½ Regeneration: 2 hp/round
+ï¿½ Protected Against: Normal/+1/+2 Weapons and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Detect Invisibility (permanent)
+ï¿½ Constricting: 25% chance target is stunned for 1 round (save vs. death at -4 penalty neg.)
+ï¿½ Venomous: 25% chance target suffers 5 poison every second for 2 rounds (save vs. poison at -4 neg.)
 
 Known Spells:
-– Fireball (1x per 5 rounds), Dispel Magic (1x per 5 rounds), Improved Invisibility (at will), Symbol of Pain, Unholy Word, Meteor Swarm~
+ï¿½ Fireball (1x per 5 rounds), Dispel Magic (1x per 5 rounds), Improved Invisibility (at will), Symbol of Pain, Unholy Word, Meteor Swarm~
 
 @870=~Monster Summoning IX~
 @871=~Monster Summoning IX
@@ -3400,9 +3400,9 @@ Greater Wolfwere (11 HD):
  FR 50%, CR 50%, ER 50%, AR 50%
  
 Special Characteristics:
-– Magic Resistance: 50%
-– Protected Against: Normal Weapons
-– Regeneration: 2 hp/sec~
+ï¿½ Magic Resistance: 50%
+ï¿½ Protected Against: Normal Weapons
+ï¿½ Regeneration: 2 hp/sec~
 
 @817=~Absolute Immunity~
 @818=~Absolute Immunity
@@ -3560,9 +3560,9 @@ Iron Golem (18 HD):
  FR 125%, CR 100%, ER 100%, AR 100%
 
 Special Characteristics:
-– Magic Resistance: 100%
-– Protected Against: Backstabs, Normal/+1/+2 Weapons, and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Magic Resistance: 100%
+ï¿½ Protected Against: Backstabs, Normal/+1/+2 Weapons, and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
 
 Mind Flayer (12 HD):
  STR 10, DEX 10, CON 12
@@ -3572,10 +3572,10 @@ Mind Flayer (12 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 90%
-– Spellcasting: spells can be cast in this form
-– Devour Brain: target suffers a -2 penalty to Intelligence for 5 rounds
-– Psionic Blast (1x per day): target and enemies within 10' are stunned for 1 turn (save vs. spell neg.)
+ï¿½ Magic Resistance: 90%
+ï¿½ Spellcasting: spells can be cast in this form
+ï¿½ Devour Brain: target suffers a -2 penalty to Intelligence for 5 rounds
+ï¿½ Psionic Blast (1x per day): target and enemies within 10' are stunned for 1 turn (save vs. spell neg.)
 
 Nycaloth (12 HD):
  STR 20, DEX 18, CON 18
@@ -3585,10 +3585,10 @@ Nycaloth (12 HD):
  FR 100%, CR -100%, ER 0%, AR 100%
 
 Special Characteristics:
-– Magic Resistance: 70%
-– Protected Against: Normal/+1 Weapons and Poison
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Detect Invisibility (permanent)
+ï¿½ Magic Resistance: 70%
+ï¿½ Protected Against: Normal/+1 Weapons and Poison
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Detect Invisibility (permanent)
 
 Elder Spirit Troll (15 HD):
  STR 20, DEX 21, CON 20
@@ -3598,13 +3598,13 @@ Elder Spirit Troll (15 HD):
  FR 0%, CR 100%, ER 25%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 25%
-– Regeneration: 1 hp/sec
-– Protected Against: Normal/+1 Weapons
-– Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
-– Natural Invisibility: permanent improved invisibility
-– Draining: target suffers a -1 penalty to Strength for 1 turn (save vs. death at -2 neg.)
-– Slowing: target is slowed for 2 rounds (save vs. breath at -2 neg.)
+ï¿½ Magic Resistance: 25%
+ï¿½ Regeneration: 1 hp/sec
+ï¿½ Protected Against: Normal/+1 Weapons
+ï¿½ Mind Shield: conferred protection against many forms of mind-affecting magic, such as charm, command, confusion, emotion, domination, fear, feeblemind, hold, sleep, stun, psionics, and other similar effects
+ï¿½ Natural Invisibility: permanent improved invisibility
+ï¿½ Draining: target suffers a -1 penalty to Strength for 1 turn (save vs. death at -2 neg.)
+ï¿½ Slowing: target is slowed for 2 rounds (save vs. breath at -2 neg.)
 
 Alpha Wolfwere (14 HD):
  STR 20, DEX 20, CON 18
@@ -3614,9 +3614,9 @@ Alpha Wolfwere (14 HD):
  FR 50%, CR 50%, ER 50%, AR 50%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Regeneration: 3 hp/sec
-– Protected Against: Normal/+1 Weapons~
+ï¿½ Magic Resistance: 50%
+ï¿½ Regeneration: 3 hp/sec
+ï¿½ Protected Against: Normal/+1 Weapons~
 
 @837=~Freedom~
 @838=~Freedom
@@ -3721,20 +3721,20 @@ Planetar (18 HD):
  FR 50%, CR 50%, ER 100%, AR 100%
 
 Special Characteristics:
-– Magic Resistance: 75%
-– Regeneration: 2 hp/round
-– Protected Against: Backstabs, Charm, Confusion, Death, Domination, Feeblemindedness, Imprisonment, Level Drain, Maze, Normal/+1/+2 Weapons, Petrification, and Poison
-– Detect Invisibility (permanent)
-– Vorpal: 15% chance target dies (save vs. death at -2 neg.)
+ï¿½ Magic Resistance: 75%
+ï¿½ Regeneration: 2 hp/round
+ï¿½ Protected Against: Backstabs, Charm, Confusion, Death, Domination, Feeblemindedness, Imprisonment, Level Drain, Maze, Normal/+1/+2 Weapons, Petrification, and Poison
+ï¿½ Detect Invisibility (permanent)
+ï¿½ Vorpal: 15% chance target dies (save vs. death at -2 neg.)
 
 Known Spells:
- 1° Bless (x3), Resist Fear (x3)
- 2° Aid (x3), Find Trap, Know Opponent, Draw upon Divine Might
- 3° Cure Disease (x2), Holy Smite (x2), Break Enchantment (x2)
- 4° Cure Critical Wounds (x2), Death Ward (x2), Neutralize Poison (x2), Magic Circle against Evil (x2)
- 5° Chaotic Commands (x2), Raise Dead (x2), True Seeing (x2)
- 6° Blade Barrier, Bolt of Glory, Heal
- 7° Greater Restoration, Holy Word~
+ 1ï¿½ Bless (x3), Resist Fear (x3)
+ 2ï¿½ Aid (x3), Find Trap, Know Opponent, Draw upon Divine Might
+ 3ï¿½ Cure Disease (x2), Holy Smite (x2), Break Enchantment (x2)
+ 4ï¿½ Cure Critical Wounds (x2), Death Ward (x2), Neutralize Poison (x2), Magic Circle against Evil (x2)
+ 5ï¿½ Chaotic Commands (x2), Raise Dead (x2), True Seeing (x2)
+ 6ï¿½ Blade Barrier, Bolt of Glory, Heal
+ 7ï¿½ Greater Restoration, Holy Word~
 
 @859=~Summon Dark Planetar~
 @860=~Summon Dark Planetar
@@ -3758,20 +3758,20 @@ Fallen Planetar (18 HD):
  FR 100%, CR 0%, ER 100%, AR 50%
 
 Special Characteristics:
-– Magic Resistance: 75%
-– Regeneration: 2 hp/round
-– Protected Against: Backstabs, Charm, Confusion, Death, Domination, Feeblemindedness, Imprisonment, Level Drain, Maze, Normal/+1/+2 Weapons, Petrification, and Poison
-– Detect Invisibility (permanent)
-– Vorpal: 15% chance target dies (save vs. death at -2 neg.)
+ï¿½ Magic Resistance: 75%
+ï¿½ Regeneration: 2 hp/round
+ï¿½ Protected Against: Backstabs, Charm, Confusion, Death, Domination, Feeblemindedness, Imprisonment, Level Drain, Maze, Normal/+1/+2 Weapons, Petrification, and Poison
+ï¿½ Detect Invisibility (permanent)
+ï¿½ Vorpal: 15% chance target dies (save vs. death at -2 neg.)
 
 Known Spells:
- 1° Doom (x3), Resist Fear (x3)
- 2° Hold Person (x3), Find Trap, Know Opponent, Silence
- 3° Rigid Thinking (x2), Unholy Blight (x2), Break Enchantment (x2)
- 4° Cause Critical Wounds (x2), Mental Domination (x2), Poison (x2), Cloak of Fear (x2)
- 5° Flame Strike (x2), Greater Command (x2), True Seeing (x2)
- 6° Blade Barrier, Dolorous Decay, Harm
- 7° Fire Storm, Unholy Word~
+ 1ï¿½ Doom (x3), Resist Fear (x3)
+ 2ï¿½ Hold Person (x3), Find Trap, Know Opponent, Silence
+ 3ï¿½ Rigid Thinking (x2), Unholy Blight (x2), Break Enchantment (x2)
+ 4ï¿½ Cause Critical Wounds (x2), Mental Domination (x2), Poison (x2), Cloak of Fear (x2)
+ 5ï¿½ Flame Strike (x2), Greater Command (x2), True Seeing (x2)
+ 6ï¿½ Blade Barrier, Dolorous Decay, Harm
+ 7ï¿½ Fire Storm, Unholy Word~
 
 @861=~Comet~
 @862=~Comet
@@ -3800,12 +3800,12 @@ Cat (3 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Find Traps: 40%
-– Pick Pockets: 60%
-– Move Silently: 80%
-– Hide in Shadows: 80%
-– Detect Illusion: 40%
+ï¿½ Magic Resistance: 50%
+ï¿½ Find Traps: 40%
+ï¿½ Pick Pockets: 60%
+ï¿½ Move Silently: 80%
+ï¿½ Hide in Shadows: 80%
+ï¿½ Detect Illusion: 40%
 
 Weight: 5
 Usable By:
@@ -3821,12 +3821,12 @@ Cat (8 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 75%
-– Find Traps: 60%
-– Pick Pockets: 80%
-– Move Silently: 100%
-– Hide in Shadows: 100%
-– Detect Illusion: 60%
+ï¿½ Magic Resistance: 75%
+ï¿½ Find Traps: 60%
+ï¿½ Pick Pockets: 80%
+ï¿½ Move Silently: 100%
+ï¿½ Hide in Shadows: 100%
+ï¿½ Detect Illusion: 60%
 
 Weight: 5
 Usable By:
@@ -3843,9 +3843,9 @@ Dust Mephit (3 HD):
  FR 100%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 25%
-– Regeneration: 1 hp/round
-– Glitterdust (3x per day)
+ï¿½ Magic Resistance: 25%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Glitterdust (3x per day)
 
 Weight: 5
 Usable By:
@@ -3861,11 +3861,11 @@ Dust Mephit (8 HD):
  FR 100%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Regeneration: 1 hp/round
-– Glitterdust (3x per day)
-– Stoneskin (1x per day)
-– Prismatic Spray (1x per day)
+ï¿½ Magic Resistance: 50%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Glitterdust (3x per day)
+ï¿½ Stoneskin (1x per day)
+ï¿½ Prismatic Spray (1x per day)
 
 Weight: 5
 Usable By:
@@ -3882,9 +3882,9 @@ Fairy Dragon (3 HD):
  FR 0%, CR 0%, ER 100%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 25%
-– Mirror Image (1x per day)
-– Invisibility (1x per day)
+ï¿½ Magic Resistance: 25%
+ï¿½ Mirror Image (1x per day)
+ï¿½ Invisibility (1x per day)
 
 Weight: 5
 Usable By:
@@ -3900,10 +3900,10 @@ Fairy Dragon (8 HD):
  FR 0%, CR 0%, ER 100%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Mirror Image (3x per day)
-– Invisibility Sphere (1x per day)
-– Improved Invisibility (1x per day)
+ï¿½ Magic Resistance: 50%
+ï¿½ Mirror Image (3x per day)
+ï¿½ Invisibility Sphere (1x per day)
+ï¿½ Improved Invisibility (1x per day)
 
 Weight: 5
 Usable By:
@@ -3920,12 +3920,12 @@ Ferret (3 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Find Traps: 40%
-– Pick Pockets: 80%
-– Move Silently: 60%
-– Hide in Shadows: 60%
-– Detect Illusion: 40%
+ï¿½ Magic Resistance: 50%
+ï¿½ Find Traps: 40%
+ï¿½ Pick Pockets: 80%
+ï¿½ Move Silently: 60%
+ï¿½ Hide in Shadows: 60%
+ï¿½ Detect Illusion: 40%
 
 Weight: 5
 Usable By:
@@ -3941,12 +3941,12 @@ Ferret (8 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 75%
-– Find Traps: 60%
-– Pick Pockets: 100%
-– Move Silently: 80%
-– Hide in Shadows: 80%
-– Detect Illusion: 60%
+ï¿½ Magic Resistance: 75%
+ï¿½ Find Traps: 60%
+ï¿½ Pick Pockets: 100%
+ï¿½ Move Silently: 80%
+ï¿½ Hide in Shadows: 80%
+ï¿½ Detect Illusion: 60%
 
 Weight: 5
 Usable By:
@@ -3963,10 +3963,10 @@ Imp (3 HD):
  FR 100%, CR 100%, ER 100%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 25%
-– Regeneration: 1 hp/round
-– Dire Charm (1x per day)
-– Web (1x per day)
+ï¿½ Magic Resistance: 25%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Dire Charm (1x per day)
+ï¿½ Web (1x per day)
 
 Weight: 5
 Usable By:
@@ -3982,12 +3982,12 @@ Imp (8 HD):
  FR 100%, CR 100%, ER 100%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Regeneration: 1 hp/round
-– Protected Against: Normal Weapons
-– Dire Charm (1x per day)
-– Web (3x per day)
-– Polymorph Self (1x per day)
+ï¿½ Magic Resistance: 50%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Protected Against: Normal Weapons
+ï¿½ Dire Charm (1x per day)
+ï¿½ Web (3x per day)
+ï¿½ Polymorph Self (1x per day)
 
 Weight: 5
 Usable By:
@@ -4004,11 +4004,11 @@ Pseudodragon (3 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 25%
-– Regeneration: 1 hp/round
-– Sleeping: target will fall asleep for 1 turn (save vs. death neg.)
-– Blur (1x per day)
-– Detect Invisibility (1x per day)
+ï¿½ Magic Resistance: 25%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Sleeping: target will fall asleep for 1 turn (save vs. death neg.)
+ï¿½ Blur (1x per day)
+ï¿½ Detect Invisibility (1x per day)
 
 Weight: 5
 Usable By:
@@ -4024,11 +4024,11 @@ Pseudodragon (8 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Regeneration: 1 hp/round
-– Sleeping: target will fall asleep for 1 turn (save vs. death neg.)
-– Blur (1x per day)
-– True Seeing (1x per day)
+ï¿½ Magic Resistance: 50%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Sleeping: target will fall asleep for 1 turn (save vs. death neg.)
+ï¿½ Blur (1x per day)
+ï¿½ True Seeing (1x per day)
 
 Weight: 5
 Usable By:
@@ -4045,11 +4045,11 @@ Quasit (3 HD):
  FR 100%, CR 100%, ER 100%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 25%
-– Regeneration: 1 hp/round
-– Toxins: target suffers 1 poison damage every second for 1 round (save vs. poison neg.)
-– Blur (1x per day)
-– Horror (1x per day)
+ï¿½ Magic Resistance: 25%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Toxins: target suffers 1 poison damage every second for 1 round (save vs. poison neg.)
+ï¿½ Blur (1x per day)
+ï¿½ Horror (1x per day)
 
 Weight: 5
 Usable By:
@@ -4065,13 +4065,13 @@ Quasit (8 HD):
  FR 100%, CR 100%, ER 100%, AR 0%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Regeneration: 1 hp/round
-– Protected Against: Normal Weapons
-– Toxins: target suffers 1 poison damage every second for 1 round (save vs. poison neg.)
-– Blur (1x per day)
-– Horror (3x per day)
-– Chaos (1x per day)
+ï¿½ Magic Resistance: 50%
+ï¿½ Regeneration: 1 hp/round
+ï¿½ Protected Against: Normal Weapons
+ï¿½ Toxins: target suffers 1 poison damage every second for 1 round (save vs. poison neg.)
+ï¿½ Blur (1x per day)
+ï¿½ Horror (3x per day)
+ï¿½ Chaos (1x per day)
 
 Weight: 5
 Usable By:
@@ -4088,11 +4088,11 @@ Rabbit (3 HD):
  FR 50%, CR 50%, ER 50%, AR 50%
 
 Special Characteristics:
-– Magic Resistance: 50%
-– Find Traps: 80%
-– Move Silently: 80%
-– Hide in Shadows: 80%
-– Detect Illusion: 80%
+ï¿½ Magic Resistance: 50%
+ï¿½ Find Traps: 80%
+ï¿½ Move Silently: 80%
+ï¿½ Hide in Shadows: 80%
+ï¿½ Detect Illusion: 80%
 
 Weight: 5
 Usable By:
@@ -4108,11 +4108,11 @@ Rabbit (8 HD):
  FR 50%, CR 50%, ER 50%, AR 50%
 
 Special Characteristics:
-– Magic Resistance: 75%
-– Find Traps: 100%
-– Move Silently: 100%
-– Hide in Shadows: 100%
-– Detect Illusion: 100%
+ï¿½ Magic Resistance: 75%
+ï¿½ Find Traps: 100%
+ï¿½ Move Silently: 100%
+ï¿½ Hide in Shadows: 100%
+ï¿½ Detect Illusion: 100%
 
 Weight: 5
 Usable By:

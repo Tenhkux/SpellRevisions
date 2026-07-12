@@ -506,7 +506,7 @@ Casting Time: 2
 Area of Effect: 1 creature
 Saving Throw: None
 
-By means of this spell, the wizard creates a magical arrow that speeds to its target unerringly. The arrow deals 1D6 + 2 missile damage and 2D4 acid damage, and will deal an additional 2D4 acid damage at the end of each round for the duration of the spell, up to a maximum of 5 rounds at 15th level.~
+By means of this spell, the wizard creates a magical arrow that speeds to its target unerringly. The arrow deals 1D6 + 2 missile damage and 2D4 acid damage, and will deal an additional 2D4 acid damage at the end of each round for the duration of the spell, up to a maximum of 7 rounds at 21st level.~
 
 @471=~Mirror Image~
 @472=~Mirror Image
@@ -709,8 +709,8 @@ Hobgoblin Shaman (4 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Known Spells:
- 1° Armor of Faith, Bless, Cure Light Wounds (x2), Resist Fear
- 2° Chant, Hold Person, Silence~
+ 1ï¿½ Armor of Faith, Bless, Cure Light Wounds (x2), Resist Fear
+ 2ï¿½ Chant, Hold Person, Silence~
 
 /*------------------Level 3------------------*/
 
@@ -1665,9 +1665,9 @@ Special Characteristics:
  Invisibility (at will)
 
 Known Spells:
- 1° Obscuring Mist, Magic Missile (x2), Shield
- 2° Horror, Mirror Image
- 3° Slow, Dire Charm~
+ 1ï¿½ Obscuring Mist, Magic Missile (x2), Shield
+ 2ï¿½ Horror, Mirror Image
+ 3ï¿½ Slow, Dire Charm~
 
 @619=~Shadow Door~
 @620=~Shadow Door
@@ -2695,11 +2695,11 @@ Special Characteristics:
  Fiery: target suffers 1D4 fire damage
 
 Known Spells:
- 1° Burning Hands, Magic Missile (x2), Shield
- 2° Agannazar's Scorcher, Invisibility (x2)
- 3° Fireball (x3)
- 4° Fire Shield (x2)
- 5° Conjure Lesser Fire Elemental~
+ 1ï¿½ Burning Hands, Magic Missile (x2), Shield
+ 2ï¿½ Agannazar's Scorcher, Invisibility (x2)
+ 3ï¿½ Fireball (x3)
+ 4ï¿½ Fire Shield (x2)
+ 5ï¿½ Conjure Lesser Fire Elemental~
 
 @751=~Summon Djinni~
 @752=~Summon Djinni
@@ -2722,11 +2722,11 @@ Djinni (10 HD):
  FR 0%, CR 0%, ER 0%, AR 0%
 
 Known Spells:
- 1° Magic Missile (x3), Shield
- 2° Invisibility (x2), Mirror Image
- 3° Haste, Lightning Bolt (x2)
- 4° Improved Invisibility, Minor Globe of Invulnerability
- 5° Conjure Lesser Air Elemental~
+ 1ï¿½ Magic Missile (x3), Shield
+ 2ï¿½ Invisibility (x2), Mirror Image
+ 3ï¿½ Haste, Lightning Bolt (x2)
+ 4ï¿½ Improved Invisibility, Minor Globe of Invulnerability
+ 5ï¿½ Conjure Lesser Air Elemental~
 
 @753=~Summon Hakeashar~
 @754=~Summon Hakeashar
@@ -3505,13 +3505,13 @@ Special Characteristics:
  Vorpal: 15% chance target dies (save vs. death at -2 neg.)
 
 Known Spells:
- 1° Bless (x3), Resist Fear (x3)
- 2° Aid (x3), Find Trap, Know Opponent, Draw upon Divine Might
- 3° Cure Disease (x2), Holy Smite (x2), Break Enchantment (x2)
- 4° Cure Critical Wounds (x2), Death Ward (x2), Neutralize Poison (x2), Magic Circle against Evil (x2)
- 5° Chaotic Commands (x2), Raise Dead (x2), True Seeing (x2)
- 6° Blade Barrier, Bolt of Glory, Heal
- 7° Greater Restoration, Holy Word~
+ 1ï¿½ Bless (x3), Resist Fear (x3)
+ 2ï¿½ Aid (x3), Find Trap, Know Opponent, Draw upon Divine Might
+ 3ï¿½ Cure Disease (x2), Holy Smite (x2), Break Enchantment (x2)
+ 4ï¿½ Cure Critical Wounds (x2), Death Ward (x2), Neutralize Poison (x2), Magic Circle against Evil (x2)
+ 5ï¿½ Chaotic Commands (x2), Raise Dead (x2), True Seeing (x2)
+ 6ï¿½ Blade Barrier, Bolt of Glory, Heal
+ 7ï¿½ Greater Restoration, Holy Word~
 
 @859=~Summon Dark Planetar~
 @860=~Summon Dark Planetar
@@ -3541,13 +3541,13 @@ Special Characteristics:
  Vorpal: 15% chance target dies (save vs. death at -2 neg.)
 
 Known Spells:
- 1° Doom (x3), Resist Fear (x3)
- 2° Hold Person (x3), Find Trap, Know Opponent, Silence
- 3° Rigid Thinking (x2), Unholy Blight (x2), Break Enchantment (x2)
- 4° Cause Critical Wounds (x2), Mental Domination (x2), Poison (x2), Cloak of Fear (x2)
- 5° Flame Strike (x2), Greater Command (x2), True Seeing (x2)
- 6° Blade Barrier, Dolorous Decay, Harm
- 7° Fire Storm, Unholy Word~
+ 1ï¿½ Doom (x3), Resist Fear (x3)
+ 2ï¿½ Hold Person (x3), Find Trap, Know Opponent, Silence
+ 3ï¿½ Rigid Thinking (x2), Unholy Blight (x2), Break Enchantment (x2)
+ 4ï¿½ Cause Critical Wounds (x2), Mental Domination (x2), Poison (x2), Cloak of Fear (x2)
+ 5ï¿½ Flame Strike (x2), Greater Command (x2), True Seeing (x2)
+ 6ï¿½ Blade Barrier, Dolorous Decay, Harm
+ 7ï¿½ Fire Storm, Unholy Word~
 
 @861=~Comet~
 @862=~Comet
