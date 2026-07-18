@@ -1,10 +1,10 @@
 BACKUP ~weidu_external\backup\spell_rev~
-AUTHOR ~Bartimaeus in the SR Revised thread at forums.gibberlings3.net~
+AUTHOR ~~
 README ~spell_rev\readme-spell_rev.html~
 
 ASK_EVERY_COMPONENT
 
-VERSION ~v4 (Revised v1.3.967)~
+VERSION ~v0.1 (Revised v1.3.967)~
 
 ALWAYS
 
@@ -41,10 +41,6 @@ END
 LANGUAGE ~English~
          ~english~
          ~spell_rev\languages\english\setup.tra~
-		 
-LANGUAGE ~Simplified Chinese~
-         ~schinese~
-		 ~spell_rev\languages\schinese\setup.tra~
 
 
 //\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
@@ -58,24 +54,6 @@ BEGIN @10000
 DESIGNATED 0
 LABEL "dv-spell_rev-main"
 REQUIRE_PREDICATE (ENGINE_IS ~soa tob bgee bg2ee eet iwdee~) @10102 // ~This mod is designed for the Baldur's Gate II engine and will not function on other games.~
-
-// ToBEx
-ACTION_IF install_tobex && (ENGINE_IS ~tob~) BEGIN
-  OUTER_SPRINT ~TOBEX_MOD_DIRECTORY~ ~spell_rev~
-  LOAD_TRA ~spell_rev/tobex_redist/TobEx.tra~
-  INCLUDE ~spell_rev/tobex_redist/TobEx.tpa~
-  
-  COPY_EXISTING ~tobex_ini/ToBExTweak.ini~ ~tobex_ini~
-    REPLACE_TEXTUALLY ~Apply Concentration Check On Damage=0~ ~Apply Concentration Check On Damage=1~
-END
-
-/*
-ACTION_IF FILE_EXISTS_IN_GAME ~concentr.2da~ BEGIN // EE v2.0+
-  COPY_EXISTING ~concentr.2da~ ~override~
-    SET_2DA_ENTRY 2 1 2 ~1~ // enable concentration check on EE games
-  BUT_ONLY
-END
-*/
 
 INCLUDE ~spell_rev/lib/ds.tph~
 
@@ -110,61 +88,6 @@ END
 //\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
 ////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
 
-/*------Deva and Planetar Animations------*/
-
-BEGIN @10001
-DESIGNATED 10
-LABEL "dv-spell_rev-deva_planetar_animations"
-REQUIRE_PREDICATE (ENGINE_IS ~tob bgee bg2ee eet iwdee~) @10101 // ~This component requires Baldur's Gate II: Throne of Bhaal be installed.~
-
-INCLUDE ~spell_rev/components/celestials.tpa~
-
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-
-/*------Mirror Image Fix------*/
-
-BEGIN @10002
-DESIGNATED 20
-LABEL "dv-spell_rev-mirror_image_fix"
-REQUIRE_PREDICATE (ENGINE_IS ~soa tob bgee bg2ee eet iwdee~) @10102 // ~This mod is designed for the Baldur's Gate II engine and will not function on other games.~
-
-INCLUDE ~spell_rev/components/mirror_image_vs_aoe.tpa~
-
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-
-/*------Dispel Magic Fix------*/
-
-BEGIN @10003
-DESIGNATED 30
-LABEL "dv-spell_rev-dispel_magic_fix"
-REQUIRE_PREDICATE (ENGINE_IS ~soa tob bgee bg2ee eet~) @10102 // ~This mod is designed for the Baldur's Gate II engine and will not function on other games.~
-
-INCLUDE ~spell_rev/components/dispellable_items.tpa~
-
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-
-/*------NWN-style Spell Deflection------*/
-
-BEGIN @10009
-DESIGNATED 55
-LABEL "dv-spell_rev-nwn_style_spell_deflection"
-
-INCLUDE ~spell_rev/components/nwn_spell_deflection.tpa~
-
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-
 /*------Update Spellbooks of Joinable NPCs------*/
 
 BEGIN @10006
@@ -186,31 +109,3 @@ ACTION_IF NOT MOD_IS_INSTALLED ~Divine_Remix~ ~0~ BEGIN
 END
 
 INCLUDE ~spell_rev/components/fix_arcane_spellbooks.tpa~
-
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-
-/*--------Revised HLAs----------------*/
-
-BEGIN @10007
-DESIGNATED 65
-LABEL "dv-spell_rev-revised_hlas"
-REQUIRE_PREDICATE (ENGINE_IS ~soa tob bg2ee eet~) @10102 // ~This mod is designed for the Baldur's Gate II engine and will not function on other games.~
-INCLUDE ~spell_rev/lib/kreso_hla.tph~
-
-PRINT @10105 // ~Done!~
-
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\\\
-////\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\//\\
-
-/*------Revised Saving Throws------*/
-
-/* BEGIN @10008
-DESIGNATED 70
-LABEL "dv-spell_rev-revised_saving_throws"
-REQUIRE_PREDICATE (ENGINE_IS ~soa tob bg2ee eet~) @8996
-INCLUDE ~spell_rev/components/saving_throw_tables.tpa~ */
